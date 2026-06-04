@@ -1,0 +1,39 @@
+.home {
+    width: 100%;
+    max-width: 1200px;
+    padding: 2rem;
+    margin: 0 auto;
+}
+
+.home main {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.home section {
+    padding: 1.5rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.home section h2 {
+    margin-top: 0;
+    color: #333;
+    font-size: 1.5rem;
+}
+
+.home section p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.home section ul {
+    list-style-position: inside;
+    color: #666;
+}
+
+.home section li {
+    margin: 0.5rem 0;
+}
